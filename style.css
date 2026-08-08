@@ -284,7 +284,7 @@ HERO SECTION
     overflow:hidden;
     background:linear-gradient(rgba(11,46,89,.82),
     rgba(11,46,89,.82)),
-    url("Images/FaithBanner.jpg") center/cover;
+    url("FaithBanner.jpg") center/cover;
 
 }
 
@@ -1464,25 +1464,25 @@ PROFESSIONAL IMAGE BANNERS
 
 .welcome-banner{
 
-    background-image:url("Images/Church.jpg");
+    background-image:url("Church.jpg");
 
 }
 
 .worship-banner{
 
-    background-image:url("Images/Church 2.jpg");
+    background-image:url("Church 2.jpg");
 
 }
 
 .gospel-banner{
 
-    background-image:url("Images/Reachout.jpg");
+    background-image:url("Reachout.jpg");
 
 }
 
 .invitation-banner{
 
-    background-image:url("Images/Retreat.jpg");
+    background-image:url("Retreat.jpg");
 
 }
 
